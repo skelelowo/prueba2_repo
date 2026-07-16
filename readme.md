@@ -1,4 +1,4 @@
-•	Nombre del proyecto (ej. “LP-EB-zzzz- NOMBRE APELLIDO”)
+•	Nombre del proyecto ( “LP-EB-FabricioDelacruz”)
 •	Descripción breve del propósito de la página
 Landing Page para la plataforma de comercio electrónico **ShopNow Express**, diseñada para promocionar un sitio web que centraliza la venta de productos de diferentes categorías como tecnología, moda, hogar, belleza, accesorios y productos de uso diario.
 
